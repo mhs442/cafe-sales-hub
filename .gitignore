@@ -1,0 +1,39 @@
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+*.swp
+*.swo
+
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+gradlew
+gradlew.bat
+gradle/
+
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+application-local.yml
+
+# Spring Boot
+.m2/
